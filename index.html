@@ -203,8 +203,10 @@ body_class: home
   <div class="container narrow center">
     <p class="eyebrow">Get in touch</p>
     <h2>{{ p.contact.title }}</h2>
+    {% if p.email != "" and p.email %}
     <p class="section-lead">{{ p.contact.text }}</p>
-    {% if p.email != "" and p.email %}<p><a class="btn" href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}
+    <p><a class="btn" href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+    {% endif %}
     <p class="links">{% for l in p.links %}{% if l.url != "" and l.url %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}{% if p.location %}<span class="muted">{{ p.location }}</span>{% endif %}</p>
   </div>
 </section>
