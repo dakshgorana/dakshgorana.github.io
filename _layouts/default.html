@@ -24,7 +24,7 @@
           <a href="{{ '/' | relative_url }}">Portfolio</a>
         {% endif %}
         <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Writing</a>
-        {% if p.email != "" and p.email %}<a class="btn btn-sm" href="mailto:{{ p.email }}">Email me</a>{% endif %}
+        {% if p.contact.form_key != "" and p.contact.form_key %}<button class="btn btn-sm" type="button" data-open-contact>Contact me</button>{% elsif p.email != "" and p.email %}<a class="btn btn-sm" href="mailto:{{ p.email }}">Email me</a>{% endif %}
       </nav>
     </div>
   </header>
@@ -39,5 +39,6 @@
       </span>
     </div>
   </footer>
+  {% if p.contact.form_key != "" and p.contact.form_key %}{% include contact-dialog.html %}{% endif %}
 </body>
 </html>
