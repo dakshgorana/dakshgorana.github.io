@@ -95,4 +95,8 @@ education: []
 
 contact:
   title: Let's talk about what you're building
-  text: Email is the best way to reach me.
+  text: Send me a message and it comes straight to my inbox.
+  # Web3Forms access key (free, 250 messages a month). Get one at https://web3forms.com
+  # by entering the email that should receive messages. It is safe to publish.
+  # The form only shows once this is set.
+  form_key: ""
