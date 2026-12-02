@@ -88,7 +88,7 @@ p { margin: 0 0 1rem; }
 .hero-stats dd { margin: .15rem 0 0; font-size: .85rem; color: var(--muted); line-height: 1.4; }
 .portrait { margin: 0; background: var(--surface); padding: .8rem; border-radius: 20px; box-shadow: var(--shadow); border: 1px solid var(--rule); transform: rotate(1.5deg); max-width: 360px; justify-self: end; }
 .portrait img { display: block; border-radius: 14px; aspect-ratio: 1; object-fit: cover; width: 100%; }
-.portrait figcaption { display: flex; justify-content: space-between; gap: .5rem; padding: .7rem .3rem .2rem; font-size: .9rem; }
+.portrait figcaption { font-style: normal; margin: 0; color: var(--ink); display: flex; justify-content: space-between; gap: .5rem; padding: .7rem .3rem .2rem; font-size: .9rem; }
 .portrait figcaption span { color: var(--muted); }
 
 /* Stack strip */

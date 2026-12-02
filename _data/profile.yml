@@ -8,7 +8,7 @@ role: AI Engineer                         # GUESS
 location: India                           # GUESS
 availability: ""                          # e.g. "Open to AI engineering roles"
 email: ""                                 # e.g. you@example.com
-photo: ""                                 # e.g. /assets/img/profile.jpg (square, 800px)
+photo: /assets/img/profile.jpg
 
 # Hero: "I build <headline>."
 headline: AI systems that hold up in production   # GUESS
