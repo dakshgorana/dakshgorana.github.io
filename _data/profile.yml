@@ -1,0 +1,98 @@
+# Everything personal on the site lives in this file.
+# Anything marked GUESS is a placeholder: replace it or delete it.
+# Any section whose list is empty is hidden, so the site never shows filler.
+
+name: Daksh Gorana
+initials: DG
+role: AI Engineer                         # GUESS
+location: India                           # GUESS
+availability: ""                          # e.g. "Open to AI engineering roles"
+email: ""                                 # e.g. you@example.com
+photo: ""                                 # e.g. /assets/img/profile.jpg (square, 800px)
+
+# Hero: "I build <headline>."
+headline: AI systems that hold up in production   # GUESS
+intro: >
+  I build LLM applications, inference pipelines and the engineering around
+  them. I write about what I test, with sources and runnable code.
+
+links:
+  - label: GitHub
+    url: https://github.com/dakshgorana
+  - label: LinkedIn
+    url: ""                               # GUESS: your profile URL
+  - label: Resume
+    url: ""                               # e.g. /assets/resume.pdf
+
+# Headline numbers. Only numbers you can defend in an interview.
+stats: []
+#  - value: "3+ yrs"
+#    label: Building with LLMs in production
+
+about:
+  title: ""                               # e.g. "I make AI features dependable"
+  paragraphs: []
+  quote: ""
+
+# Short list shown beside the About text.
+strengths: []
+#  - title: Evaluation first
+#    text: One line on what you do and the evidence for it.
+
+# "How I work": 3 to 5 steps.
+process:
+  title: ""
+  intro: ""
+  steps: []
+#    - name: Prototype
+#      short: Working demo on real data
+#      detail: One or two sentences.
+
+capabilities: []
+#  - title: RAG and retrieval
+#    text: One or two sentences.
+#    tags: [vector search, reranking, evaluation]
+
+skills: []
+#  - group: LLMs and agents
+#    items: [RAG, tool use, MCP, LangGraph]
+
+# Case studies. Problem, the design decision, the build, and an outcome you can prove.
+projects: []
+#  - category: Domain · Cloud
+#    title: Project name
+#    url: ""
+#    problem: What was slow, costly or broken.
+#    approach: The key design decision and why.
+#    details:
+#      - label: Retrieval
+#        text: What you built for this part.
+#    outcome: A result you can prove.
+#    tags: [Python, FastAPI]
+
+experience: []
+#  - role: AI Engineer
+#    org: Company
+#    location: City
+#    period: 2024 – present
+#    points:
+#      - What you built, and the result.
+
+recognition: []
+#  - label: Hackathon · 2025
+#    title: What you won
+#    text: One or two sentences.
+#    outcome: Prize or result
+
+credentials: []
+#  - title: Certification name
+#    issuer: Issuer
+
+education: []
+#  - degree: B.Tech, Computer Science
+#    school: University
+#    period: 2019 – 2023
+
+contact:
+  title: Let's talk about what you're building
+  text: Email is the best way to reach me.

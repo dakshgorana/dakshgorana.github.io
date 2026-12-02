@@ -1,0 +1,35 @@
+# Site settings. Edit _data/profile.yml for your bio and links.
+title: Daksh Gorana
+description: AI engineer. Notes on LLMs, inference, and building AI systems that hold up in production.
+url: "https://dakshgorana.github.io"
+baseurl: ""
+author: Daksh Gorana
+lang: en
+timezone: Asia/Kolkata
+
+permalink: /blog/:year/:month/:day/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - vendor/

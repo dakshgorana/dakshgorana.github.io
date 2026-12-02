@@ -1,0 +1,24 @@
+---
+layout: default
+title: Writing
+body_class: blog-index
+description: Notes on AI engineering, LLMs, inference and cloud.
+---
+<header class="post-hero">
+  <div class="container narrow">
+    <p class="eyebrow">Writing</p>
+    <h1>Notes on AI engineering</h1>
+    <p class="post-sub">LLMs, inference, new libraries and cloud launches, explained for engineers.</p>
+  </div>
+</header>
+<div class="container narrow post-index">
+  {% for post in site.posts %}
+  <a class="index-item" href="{{ post.url | relative_url }}">
+    <span class="muted small">{{ post.date | date: '%b %-d, %Y' }}{% if post.read_minutes %} · {{ post.read_minutes }} min read{% endif %}</span>
+    <h2>{{ post.title }}</h2>
+    {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+    {% if post.tags.size > 0 %}<p class="chips">{% for t in post.tags limit: 4 %}<span class="chip">{{ t }}</span>{% endfor %}</p>{% endif %}
+  </a>
+  {% endfor %}
+  {% if site.posts.size == 0 %}<p class="muted">No posts yet.</p>{% endif %}
+</div>

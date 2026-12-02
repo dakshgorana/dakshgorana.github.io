@@ -1,0 +1,210 @@
+---
+layout: default
+body_class: home
+---
+{% assign p = site.data.profile %}
+<section class="hero">
+  <div class="container hero-grid{% if p.photo == '' or p.photo == nil %} no-photo{% endif %}">
+    <div>
+      {% if p.availability != "" and p.availability %}<p class="pill"><span class="dot"></span>{{ p.availability }}</p>{% endif %}
+      <h1 class="hero-title">Hi, I'm {{ p.name | split: ' ' | first }}.<br>I build <span class="accent">{{ p.headline }}</span>.</h1>
+      <p class="hero-lead">{{ p.intro }}</p>
+      <p class="hero-actions">
+        {% if p.projects.size > 0 %}<a class="btn" href="#work">See my work</a>{% endif %}
+        <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+        {% if p.email != "" and p.email %}<a class="btn btn-ghost" href="mailto:{{ p.email }}">Email me</a>{% endif %}
+      </p>
+      {% if p.stats.size > 0 %}
+      <dl class="hero-stats">
+        {% for s in p.stats limit: 4 %}<div><dt>{{ s.value }}</dt><dd>{{ s.label }}</dd></div>{% endfor %}
+      </dl>
+      {% endif %}
+    </div>
+    {% if p.photo != "" and p.photo %}
+    <figure class="portrait">
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}">
+      <figcaption><strong>{{ p.name }}</strong><span>{{ p.role }}</span></figcaption>
+    </figure>
+    {% endif %}
+  </div>
+</section>
+
+{% if p.skills.size > 0 %}
+<div class="strip"><div class="container strip-inner">
+  <span class="strip-label">Stack</span>
+  {% for g in p.skills %}{% for i in g.items limit: 3 %}<span class="chip">{{ i }}</span>{% endfor %}{% endfor %}
+</div></div>
+{% endif %}
+
+{% if p.about.paragraphs.size > 0 %}
+<section id="about" class="section">
+  <div class="container two-col">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>{{ p.about.title }}</h2>
+      {% for para in p.about.paragraphs %}<p>{{ para }}</p>{% endfor %}
+      {% if p.about.quote != "" and p.about.quote %}<blockquote class="pull">{{ p.about.quote }}</blockquote>{% endif %}
+    </div>
+    {% if p.strengths.size > 0 %}
+    <aside class="card">
+      <h3 class="card-title">What I bring</h3>
+      <ol class="numbered">
+        {% for s in p.strengths %}<li><strong>{{ s.title }}</strong><span>{{ s.text }}</span></li>{% endfor %}
+      </ol>
+    </aside>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% if p.stats.size > 4 %}
+<section class="band"><div class="container band-grid">
+  {% for s in p.stats offset: 4 %}<div><strong>{{ s.value }}</strong><span>{{ s.label }}</span></div>{% endfor %}
+</div></section>
+{% endif %}
+
+{% if p.process.steps.size > 0 %}
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">How I work</p>
+    <h2>{{ p.process.title }}</h2>
+    {% if p.process.intro != "" %}<p class="section-lead">{{ p.process.intro }}</p>{% endif %}
+    <ol class="steps">
+      {% for s in p.process.steps %}
+      <li><span class="step-no">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span><h3>{{ s.name }}</h3><p class="muted">{{ s.short }}</p><p>{{ s.detail }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+{% endif %}
+
+{% if p.capabilities.size > 0 %}
+<section class="section alt">
+  <div class="container">
+    <p class="eyebrow">Capabilities</p>
+    <h2>What I own end to end</h2>
+    <div class="grid-3">
+      {% for c in p.capabilities %}
+      <article class="card">
+        <h3 class="card-title">{{ c.title }}</h3>
+        <p>{{ c.text }}</p>
+        <p class="chips">{% for t in c.tags %}<span class="chip">{{ t }}</span>{% endfor %}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if p.skills.size > 0 %}
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">Skills</p>
+    <h2>The toolbox</h2>
+    <div class="skills">
+      {% for g in p.skills %}
+      <div class="skill-group"><h3>{{ g.group }}</h3><p class="chips">{% for i in g.items %}<span class="chip">{{ i }}</span>{% endfor %}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if p.projects.size > 0 %}
+<section id="work" class="section alt">
+  <div class="container">
+    <p class="eyebrow">Selected work</p>
+    <h2>Systems I've designed and built</h2>
+    {% for w in p.projects %}
+    <article class="case">
+      <p class="case-cat">{{ w.category }}</p>
+      <h3>{% if w.url != "" and w.url %}<a href="{{ w.url }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</h3>
+      {% if w.problem %}<p><strong>The problem.</strong> {{ w.problem }}</p>{% endif %}
+      {% if w.approach %}<p><strong>The design call.</strong> {{ w.approach }}</p>{% endif %}
+      {% if w.details.size > 0 %}
+      <dl class="case-details">
+        {% for d in w.details %}<div><dt>{{ d.label }}</dt><dd>{{ d.text }}</dd></div>{% endfor %}
+      </dl>
+      {% endif %}
+      {% if w.outcome %}<p class="outcome">{{ w.outcome }}</p>{% endif %}
+      <p class="chips">{% for t in w.tags %}<span class="chip">{{ t }}</span>{% endfor %}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if p.experience.size > 0 %}
+<section id="experience" class="section">
+  <div class="container">
+    <p class="eyebrow">Experience</p>
+    <h2>Where I've built this</h2>
+    <ol class="timeline">
+      {% for e in p.experience %}
+      <li>
+        <div class="tl-head"><div><h3>{{ e.role }}</h3><p class="muted">{{ e.org }}{% if e.location %} · {{ e.location }}{% endif %}</p></div><span class="period">{{ e.period }}</span></div>
+        <ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+{% endif %}
+
+{% if p.recognition.size > 0 %}
+<section class="section alt">
+  <div class="container">
+    <p class="eyebrow">Recognition</p>
+    <h2>Wins and knowledge sharing</h2>
+    <div class="grid-3">
+      {% for r in p.recognition %}
+      <article class="card"><p class="case-cat">{{ r.label }}</p><h3 class="card-title">{{ r.title }}</h3><p>{{ r.text }}</p>{% if r.outcome %}<p class="outcome">{{ r.outcome }}</p>{% endif %}</article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if p.credentials.size > 0 or p.education.size > 0 %}
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">Credentials</p>
+    <h2>Certifications and education</h2>
+    <div class="grid-3">
+      {% for c in p.credentials %}<div class="card cred"><strong>{{ c.title }}</strong><span class="muted">{{ c.issuer }}</span></div>{% endfor %}
+      {% for e in p.education %}<div class="card cred"><strong>{{ e.degree }}</strong><span class="muted">{{ e.school }} · {{ e.period }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section{% if p.credentials.size == 0 %} alt{% endif %}">
+  <div class="container">
+    <p class="eyebrow">Writing</p>
+    <h2>Notes on AI engineering</h2>
+    {% if site.posts.size > 0 %}
+    <div class="grid-3">
+      {% for post in site.posts limit: 3 %}
+      <a class="card post-card" href="{{ post.url | relative_url }}">
+        <span class="muted small">{{ post.date | date: '%b %-d, %Y' }}{% if post.read_minutes %} · {{ post.read_minutes }} min read{% endif %}</span>
+        <h3 class="card-title">{{ post.title }}</h3>
+        <p>{{ post.description }}</p>
+      </a>
+      {% endfor %}
+    </div>
+    <p><a href="{{ '/blog/' | relative_url }}">All posts</a></p>
+    {% else %}
+    <p class="muted">The first post is on its way.</p>
+    {% endif %}
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container narrow center">
+    <p class="eyebrow">Get in touch</p>
+    <h2>{{ p.contact.title }}</h2>
+    <p class="section-lead">{{ p.contact.text }}</p>
+    {% if p.email != "" and p.email %}<p><a class="btn" href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}
+    <p class="links">{% for l in p.links %}{% if l.url != "" and l.url %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}{% if p.location %}<span class="muted">{{ p.location }}</span>{% endif %}</p>
+  </div>
+</section>
