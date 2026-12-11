@@ -10,11 +10,12 @@ email: dakshgorana3206@gmail.com
 photo: /assets/img/profile.jpg
 
 # Hero: "I build <headline>."
-headline: agentic AI systems that hold up in production
+headline: agents that ship
 intro: >
-  I design multi-agent systems, production RAG and enterprise knowledge
-  platforms on AWS, from planner/router orchestration and tool calling to
-  evaluation, guardrails and observability.
+  Multi-agent systems and production RAG for telecom, banking, healthcare
+  and manufacturing, deployed in the client's own AWS account. I take each
+  one from requirements and architecture to a system running with
+  guardrails, evaluation and monitoring.
 
 links:
   - label: GitHub
@@ -31,9 +32,9 @@ stats:
   - value: "2+ yrs"
     label: Focused on Generative AI
   - value: "5"
-    label: Industries, from telecom to healthcare
-  - value: "NVIDIA"
-    label: GenAI LLMs Associate and Professional
+    label: Telecom · Banking · Healthcare · Mfg · Enterprise
+  - value: "5 certs"
+    label: NVIDIA · Databricks · Microsoft Azure
   - value: "80%"
     label: Faster enterprise information retrieval
   - value: "7 h → 2 min"
@@ -44,24 +45,21 @@ stats:
     label: Less manual code re-engineering
 
 about:
-  title: I build agents that answer from real data, safely
+  title: Agents are only useful when they are right
   paragraphs:
     - >
-      I'm an AI engineer with 4.5 years in software and AI engineering, the
-      last 2+ focused on Generative AI. I design agentic systems end to end:
-      orchestration, tool calling, grounded retrieval over structured and
-      unstructured data, structured outputs, evaluation and production
-      observability.
+      I'm an agentic AI engineer: I design, build and run AI agents that work
+      on a company's own data and systems.
     - >
-      Today I work as a contract AI engineer on multi-tenant agentic platforms
-      for telecom and banking clients: customer care agents across social and
-      email channels, a voice bot, and new agent use cases taken from
-      requirements to architecture.
+      Today I work on contract for telecom and banking clients, on a
+      multi-tenant agent platform on AWS: customer care agents across social
+      media and email, a voice bot for a digital bank, and new agent use cases
+      that I take from client requirements to architecture.
     - >
-      Before that I delivered GenAI on AWS for enterprise knowledge,
-      healthcare, manufacturing and code modernization at Xebia and Celebal
-      Technologies. I hold NVIDIA's Generative AI LLMs certification at both
-      Associate and Professional level.
+      Before that, at Xebia and Celebal Technologies, I shipped GenAI on AWS
+      for enterprise knowledge, healthcare, manufacturing and code
+      modernization. I'm certified in Generative AI by NVIDIA (Professional
+      and Associate) and Databricks, and in Azure by Microsoft.
   quote: ""
 
 strengths:
@@ -125,7 +123,7 @@ skills:
 
 projects:
   - category: Telecom · AWS
-    title: Airyn, multi-tenant agentic customer care platform
+    title: Agentic customer care across social and email
     url: ""
     problem: Telecom accounts needed customer care and social listening across X, Facebook, Facebook Ads and Outlook email.
     approach: One multi-tenant agent platform on AWS, with channel-specific ingestion and response workflows.
@@ -135,11 +133,11 @@ projects:
       - label: Banking tenant
         text: Replicated the stack into a digital bank's own AWS account, delivering a voice bot and social media manager.
       - label: New use cases
-        text: Requirements and architecture for an in-store kiosk agent, form rebate automation and a SIM registration agent.
+        text: Requirements and architecture for new agents, including in-store self-service and form automation.
     outcome: Live across four channels, with a dedicated tenant for a digital bank.
     tags: [AWS, multi-agent, voice bot, multi-tenant]
   - category: Enterprise knowledge · AWS Bedrock
-    title: Secure multi-agent knowledge retrieval platform
+    title: Multi-agent enterprise Q&A
     url: ""
     problem: Answers were spread across Redshift, Aurora PostgreSQL and unstructured documents.
     approach: A planner/router layer sends each question to a specialised SQL, metric query or document agent.
@@ -153,7 +151,7 @@ projects:
     outcome: 80% less time to find enterprise information.
     tags: [Bedrock, Claude 3.5 Sonnet, OpenSearch, Step Functions]
   - category: Healthcare (regulated) · AWS
-    title: Real-time ambient clinical intelligence
+    title: Clinical documentation from live consultations
     url: ""
     problem: Doctors spent consultation time on clinical documentation.
     approach: Live speech-to-text with a three-stage pipeline that turns the conversation into a structured prescription.
@@ -167,7 +165,7 @@ projects:
     outcome: Over 90% prescription accuracy across English and Hindi.
     tags: [Transcribe Medical, Whisper, Comprehend Medical]
   - category: Manufacturing · AWS
-    title: Supply chain compliance and document digitization
+    title: Supplier document validation
     url: ""
     problem: High-volume supplier documents arrived in PDF, Excel and Word, and were checked by hand.
     approach: Extraction and validation agents normalize vendor data into structured JSON schemas.
@@ -179,7 +177,7 @@ projects:
     outcome: From about 7 hours to under 2 minutes per unit, at 99.5% data accuracy.
     tags: [Bedrock, Claude 3 Haiku, DynamoDB, SQS]
   - category: Enterprise modernization
-    title: GenAI code migration, SAP ABAP to PySpark and SQL
+    title: Legacy code migration with GenAI
     url: ""
     problem: Legacy SAP ABAP had to be rewritten by hand.
     approach: A custom AST parser and a self-correcting generation loop on Bedrock (Claude 3.5 Sonnet).
@@ -195,10 +193,10 @@ experience:
     location: Remote
     period: Jul 2026 – Present
     points:
-      - Built and extended Airyn, a multi-tenant agentic customer care and social listening platform on AWS for telecom accounts.
+      - Built and extended a multi-tenant agentic customer care and social listening platform on AWS for a telecom client.
       - Delivered agent pipelines across X, Facebook, Facebook Ads and Outlook email, and specified and built the email agent.
       - Replicated the stack into a digital bank's AWS account as a dedicated tenant, with a voice bot and social media manager.
-      - Led requirements and architecture for kiosk, form rebate and SIM registration agent use cases.
+      - Led requirements gathering and architecture for new agent use cases.
   - role: Consultant, AI Engineer
     org: Xebia
     period: Mar 2025 – Jul 2026
