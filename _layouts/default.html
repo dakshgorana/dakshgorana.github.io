@@ -18,8 +18,10 @@
       <nav class="topnav">
         {% if page.body_class == 'home' %}
           {% if p.about.paragraphs.size > 0 %}<a href="#about">About</a>{% endif %}
+          {% if p.capabilities.size > 0 %}<a href="#capabilities">Capabilities</a>{% endif %}
           {% if p.projects.size > 0 %}<a href="#work">Work</a>{% endif %}
           {% if p.experience.size > 0 %}<a href="#experience">Experience</a>{% endif %}
+          {% if p.credentials.size > 0 %}<a href="#credentials">Credentials</a>{% endif %}
         {% else %}
           <a href="{{ '/' | relative_url }}">Portfolio</a>
         {% endif %}

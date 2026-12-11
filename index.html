@@ -80,7 +80,7 @@ body_class: home
 {% endif %}
 
 {% if p.capabilities.size > 0 %}
-<section class="section alt">
+<section id="capabilities" class="section alt">
   <div class="container">
     <p class="eyebrow">Capabilities</p>
     <h2>What I own end to end</h2>
@@ -98,7 +98,7 @@ body_class: home
 {% endif %}
 
 {% if p.skills.size > 0 %}
-<section class="section">
+<section id="skills" class="section">
   <div class="container">
     <p class="eyebrow">Skills</p>
     <h2>The toolbox</h2>
@@ -144,7 +144,7 @@ body_class: home
       {% for e in p.experience %}
       <li>
         <div class="tl-head"><div><h3>{{ e.role }}</h3><p class="muted">{{ e.org }}{% if e.location %} · {{ e.location }}{% endif %}</p></div><span class="period">{{ e.period }}</span></div>
-        <ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+        {% if e.points.size > 0 %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
       </li>
       {% endfor %}
     </ol>
@@ -167,7 +167,7 @@ body_class: home
 {% endif %}
 
 {% if p.credentials.size > 0 or p.education.size > 0 %}
-<section class="section">
+<section id="credentials" class="section">
   <div class="container">
     <p class="eyebrow">Credentials</p>
     <h2>Certifications and education</h2>

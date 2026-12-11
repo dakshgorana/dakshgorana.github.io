@@ -1,102 +1,240 @@
 # Everything personal on the site lives in this file.
-# Anything marked GUESS is a placeholder: replace it or delete it.
 # Any section whose list is empty is hidden, so the site never shows filler.
 
 name: Daksh Gorana
 initials: DG
-role: AI Engineer                         # GUESS
-location: India                           # GUESS
-availability: ""                          # e.g. "Open to AI engineering roles"
-email: ""                                 # e.g. you@example.com
+role: Agentic AI Engineer
+location: Jaipur, India · Remote
+availability: Open to remote contract AI engineering roles
+email: dakshgorana3206@gmail.com
 photo: /assets/img/profile.jpg
 
 # Hero: "I build <headline>."
-headline: AI systems that hold up in production   # GUESS
+headline: agentic AI systems that hold up in production
 intro: >
-  I build LLM applications, inference pipelines and the engineering around
-  them. I write about what I test, with sources and runnable code.
+  I design multi-agent systems, production RAG and enterprise knowledge
+  platforms on AWS, from planner/router orchestration and tool calling to
+  evaluation, guardrails and observability.
 
 links:
   - label: GitHub
     url: https://github.com/dakshgorana
   - label: LinkedIn
-    url: ""                               # GUESS: your profile URL
+    url: https://www.linkedin.com/in/daksh-gorana
   - label: Resume
     url: ""                               # e.g. /assets/resume.pdf
 
-# Headline numbers. Only numbers you can defend in an interview.
-stats: []
-#  - value: "3+ yrs"
-#    label: Building with LLMs in production
+# First four show in the hero, the rest in the band under About.
+stats:
+  - value: "4.5 yrs"
+    label: Software and AI engineering
+  - value: "2+ yrs"
+    label: Focused on Generative AI
+  - value: "5"
+    label: Industries, from telecom to healthcare
+  - value: "NVIDIA"
+    label: GenAI LLMs Associate and Professional
+  - value: "80%"
+    label: Faster enterprise information retrieval
+  - value: "7 h → 2 min"
+    label: Supplier document processing per unit
+  - value: ">90%"
+    label: Prescription accuracy, English and Hindi
+  - value: "75%"
+    label: Less manual code re-engineering
 
 about:
-  title: ""                               # e.g. "I make AI features dependable"
-  paragraphs: []
+  title: I build agents that answer from real data, safely
+  paragraphs:
+    - >
+      I'm an AI engineer with 4.5 years in software and AI engineering, the
+      last 2+ focused on Generative AI. I design agentic systems end to end:
+      orchestration, tool calling, grounded retrieval over structured and
+      unstructured data, structured outputs, evaluation and production
+      observability.
+    - >
+      Today I work as a contract AI engineer on multi-tenant agentic platforms
+      for telecom and banking clients: customer care agents across social and
+      email channels, a voice bot, and new agent use cases taken from
+      requirements to architecture.
+    - >
+      Before that I delivered GenAI on AWS for enterprise knowledge,
+      healthcare, manufacturing and code modernization at Xebia and Celebal
+      Technologies. I hold NVIDIA's Generative AI LLMs certification at both
+      Associate and Professional level.
   quote: ""
 
-# Short list shown beside the About text.
-strengths: []
-#  - title: Evaluation first
-#    text: One line on what you do and the evidence for it.
+strengths:
+  - title: Agents that route and use tools
+    text: Planner/router orchestration with specialised agents, tool calling and fan-out/fan-in.
+  - title: Answers grounded in your data
+    text: RAG over documents and databases, validated JSON outputs and DeepEval checks.
+  - title: Production-ready on AWS
+    text: Retries, idempotency, dead-letter queues, caching and CloudWatch alarms.
+  - title: Guardrails and compliance
+    text: PII filtering, moderation, access control and audit trails, including regulated clinical work.
+  - title: Requirements to architecture
+    text: I gather requirements, design the architecture and write the documents clients sign off on.
 
-# "How I work": 3 to 5 steps.
 process:
-  title: ""
-  intro: ""
-  steps: []
-#    - name: Prototype
-#      short: Working demo on real data
-#      detail: One or two sentences.
+  title: From use case to running system
+  intro: The same four steps on every engagement.
+  steps:
+    - name: Scope
+      short: Requirements and architecture
+      detail: Gather requirements with the client, then write the technical design and integration documents.
+    - name: Build
+      short: Agents, tools and retrieval
+      detail: Orchestration, tool calling and grounded retrieval over the client's structured and unstructured data.
+    - name: Evaluate
+      short: Measure before shipping
+      detail: Structured output validation, DeepEval scoring and self-correcting loops to cut hallucinations.
+    - name: Operate
+      short: Guardrails and observability
+      detail: Guardrails, retries, dead-letter queues, semantic caching, dashboards and alarms.
 
-capabilities: []
-#  - title: RAG and retrieval
-#    text: One or two sentences.
-#    tags: [vector search, reranking, evaluation]
+capabilities:
+  - title: Agentic systems
+    text: Multi-agent orchestration with planner/router agents, tool calling and fan-out/fan-in workflows.
+    tags: [multi-agent, tool calling, Step Functions, LangChain]
+  - title: RAG and retrieval
+    text: Production RAG and enterprise Q&A over documents and databases, with hybrid retrieval and grounding.
+    tags: [Bedrock Knowledge Bases, OpenSearch, hybrid retrieval]
+  - title: Evaluation and quality
+    text: Structured outputs, DeepEval evaluation and self-correcting generation loops.
+    tags: [DeepEval, JSON schemas, prompt engineering]
+  - title: Cloud and serverless
+    text: Agents served on AWS with retries, idempotency, dead-letter queues and observability.
+    tags: [Lambda, API Gateway, DynamoDB, SQS, CloudWatch]
+  - title: Security and guardrails
+    text: PII filtering, moderation, fine-grained access control and audit logging.
+    tags: [Bedrock Guardrails, IAM, audit trails]
+  - title: Open-source LLMs on NVIDIA
+    text: Serving open-source LLMs on NVIDIA GPUs, with cost and latency optimization.
+    tags: [NVIDIA GPUs, open-source LLMs, semantic caching]
 
-skills: []
-#  - group: LLMs and agents
-#    items: [RAG, tool use, MCP, LangGraph]
+skills:
+  - group: Agentic AI and RAG
+    items: [Multi-agent orchestration, Tool calling, Production RAG, Hybrid retrieval, Structured outputs]
+  - group: LLMs and evaluation
+    items: [Amazon Bedrock, Claude, Titan, Bedrock Guardrails, Open-source LLMs on NVIDIA GPUs, DeepEval, Prompt engineering]
+  - group: Backend and APIs
+    items: [Python, FastAPI, Flask, REST APIs, LangChain, SQL, Pandas, NumPy]
+  - group: Cloud and ops
+    items: [AWS, Microsoft Azure, Docker, Kubernetes, Redis, CloudWatch]
 
-# Case studies. Problem, the design decision, the build, and an outcome you can prove.
-projects: []
-#  - category: Domain · Cloud
-#    title: Project name
-#    url: ""
-#    problem: What was slow, costly or broken.
-#    approach: The key design decision and why.
-#    details:
-#      - label: Retrieval
-#        text: What you built for this part.
-#    outcome: A result you can prove.
-#    tags: [Python, FastAPI]
+projects:
+  - category: Telecom · AWS
+    title: Airyn, multi-tenant agentic customer care platform
+    url: ""
+    problem: Telecom accounts needed customer care and social listening across X, Facebook, Facebook Ads and Outlook email.
+    approach: One multi-tenant agent platform on AWS, with channel-specific ingestion and response workflows.
+    details:
+      - label: Email agent
+        text: Intent classification, customer ID extraction, confidence-threshold routing to automated or human handling, full case lifecycle.
+      - label: Banking tenant
+        text: Replicated the stack into a digital bank's own AWS account, delivering a voice bot and social media manager.
+      - label: New use cases
+        text: Requirements and architecture for an in-store kiosk agent, form rebate automation and a SIM registration agent.
+    outcome: Live across four channels, with a dedicated tenant for a digital bank.
+    tags: [AWS, multi-agent, voice bot, multi-tenant]
+  - category: Enterprise knowledge · AWS Bedrock
+    title: Secure multi-agent knowledge retrieval platform
+    url: ""
+    problem: Answers were spread across Redshift, Aurora PostgreSQL and unstructured documents.
+    approach: A planner/router layer sends each question to a specialised SQL, metric query or document agent.
+    details:
+      - label: Grounding
+        text: Bedrock Knowledge Bases with OpenSearch, validated JSON schemas and DeepEval evaluation.
+      - label: Serving
+        text: Lambda, API Gateway and Step Functions fan-out/fan-in, with retries, idempotency and dead-letter queues.
+      - label: Security
+        text: Bedrock Guardrails, Redis semantic caching, fine-grained ACLs, audit logs and CloudWatch alarms.
+    outcome: 80% less time to find enterprise information.
+    tags: [Bedrock, Claude 3.5 Sonnet, OpenSearch, Step Functions]
+  - category: Healthcare (regulated) · AWS
+    title: Real-time ambient clinical intelligence
+    url: ""
+    problem: Doctors spent consultation time on clinical documentation.
+    approach: Live speech-to-text with a three-stage pipeline that turns the conversation into a structured prescription.
+    details:
+      - label: Speech
+        text: AWS Transcribe Medical, with Whisper Large v3 chosen after benchmarking for noisy clinics.
+      - label: Pipeline
+        text: Comprehend Medical for ingestion, medical term normalization and JSON prescription output.
+      - label: Compliance
+        text: Domain correction logic, Bedrock Guardrails, medical-legal-regulatory checks and audit trails.
+    outcome: Over 90% prescription accuracy across English and Hindi.
+    tags: [Transcribe Medical, Whisper, Comprehend Medical]
+  - category: Manufacturing · AWS
+    title: Supply chain compliance and document digitization
+    url: ""
+    problem: High-volume supplier documents arrived in PDF, Excel and Word, and were checked by hand.
+    approach: Extraction and validation agents normalize vendor data into structured JSON schemas.
+    details:
+      - label: Ingestion
+        text: Lambda, S3 and Step Functions.
+      - label: Agents
+        text: Bedrock (Claude 3 Haiku) extraction and field-level compliance validation.
+    outcome: From about 7 hours to under 2 minutes per unit, at 99.5% data accuracy.
+    tags: [Bedrock, Claude 3 Haiku, DynamoDB, SQS]
+  - category: Enterprise modernization
+    title: GenAI code migration, SAP ABAP to PySpark and SQL
+    url: ""
+    problem: Legacy SAP ABAP had to be rewritten by hand.
+    approach: A custom AST parser and a self-correcting generation loop on Bedrock (Claude 3.5 Sonnet).
+    details:
+      - label: Quality
+        text: About 90% syntactic accuracy and 75% logical fidelity, scored with DeepEval.
+    outcome: 75% less manual re-engineering.
+    tags: [Bedrock, PySpark, DeepEval]
 
-experience: []
-#  - role: AI Engineer
-#    org: Company
-#    location: City
-#    period: 2024 – present
-#    points:
-#      - What you built, and the result.
+experience:
+  - role: Senior AI Engineer (Contract)
+    org: Enterprise telecom and banking clients
+    location: Remote
+    period: Jul 2026 – Present
+    points:
+      - Built and extended Airyn, a multi-tenant agentic customer care and social listening platform on AWS for telecom accounts.
+      - Delivered agent pipelines across X, Facebook, Facebook Ads and Outlook email, and specified and built the email agent.
+      - Replicated the stack into a digital bank's AWS account as a dedicated tenant, with a voice bot and social media manager.
+      - Led requirements and architecture for kiosk, form rebate and SIM registration agent use cases.
+  - role: Consultant, AI Engineer
+    org: Xebia
+    period: Mar 2025 – Jul 2026
+    points:
+      - Designed and delivered GenAI and agentic solutions, end-to-end pipelines, backend services and cloud integration.
+  - role: Associate Data Scientist
+    org: Celebal Technologies
+    period: Jul 2023 – Feb 2025
+    points:
+      - Promoted from Junior Associate Data Scientist in Mar 2024. ML, NLP and GenAI solution delivery.
+  - role: Intern
+    org: Celebal Technologies; Grras Solutions
+    period: Jul 2022 – Mar 2023
+    points: []
 
 recognition: []
-#  - label: Hackathon · 2025
-#    title: What you won
-#    text: One or two sentences.
-#    outcome: Prize or result
 
-credentials: []
-#  - title: Certification name
-#    issuer: Issuer
+credentials:
+  - title: "NVIDIA-Certified Professional: Generative AI LLMs"
+    issuer: NVIDIA
+  - title: "NVIDIA-Certified Associate: Generative AI LLMs"
+    issuer: NVIDIA
+  - title: "Databricks Certified Generative AI Engineer Associate"
+    issuer: Databricks
+  - title: "Azure AI Fundamentals (AI-900)"
+    issuer: Microsoft
+  - title: "Azure Fundamentals (AZ-900)"
+    issuer: Microsoft
 
-education: []
-#  - degree: B.Tech, Computer Science
-#    school: University
-#    period: 2019 – 2023
+education:
+  - degree: B.Tech
+    school: Arya College of Engineering and IT, Jaipur
+    period: 2019 – 2023
 
 contact:
   title: Let's talk about what you're building
   text: Send me a message and it comes straight to my inbox.
-  # Web3Forms access key (free, 250 messages a month). Get one at https://web3forms.com
-  # by entering the email that should receive messages. It is safe to publish.
-  # The form only shows once this is set.
+  # Web3Forms access key. It is safe to publish. The form only shows once this is set.
   form_key: "3d393bc3-a8c2-4d82-97cf-67599f71ec17"

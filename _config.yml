@@ -1,6 +1,6 @@
 # Site settings. Edit _data/profile.yml for your bio and links.
 title: Daksh Gorana
-description: AI engineer. Notes on LLMs, inference, and building AI systems that hold up in production.
+description: Agentic AI engineer. Multi-agent systems, production RAG and GenAI on AWS, NVIDIA-certified in Generative AI LLMs.
 url: "https://dakshgorana.github.io"
 baseurl: ""
 author: Daksh Gorana
