@@ -5,7 +5,7 @@ name: Daksh Gorana
 initials: DG
 role: Agentic AI Engineer
 location: Jaipur, India · Remote
-availability: Open to remote contract AI engineering roles
+availability: Available for freelance projects and contract roles
 email: dakshgorana3206@gmail.com
 photo: /assets/img/profile.jpg
 
@@ -51,15 +51,17 @@ about:
       I'm an agentic AI engineer: I design, build and run AI agents that work
       on a company's own data and systems.
     - >
-      Today I work on contract for telecom and banking clients, on a
-      multi-tenant agent platform on AWS: customer care agents across social
-      media and email, a voice bot for a digital bank, and new agent use cases
-      that I take from client requirements to architecture.
+      Most recently I built a multi-tenant agent platform on AWS for telecom
+      and banking clients: customer care agents across social media and email,
+      a voice bot for a digital bank, and new agent use cases that I took from
+      client requirements to architecture.
     - >
       Before that, at Xebia and Celebal Technologies, I shipped GenAI on AWS
       for enterprise knowledge, healthcare, manufacturing and code
       modernization. I'm certified in Generative AI by NVIDIA (Professional
       and Associate) and Databricks, and in Azure by Microsoft.
+    - >
+      I'm available for freelance projects and contract roles, remote.
   quote: ""
 
 strengths:
@@ -188,8 +190,8 @@ projects:
     tags: [Bedrock, PySpark, DeepEval]
 
 experience:
-  - role: Senior AI Engineer (Contract)
-    org: Enterprise telecom and banking clients
+  - role: Senior AI Engineer
+    org: Telecom and banking clients
     location: Remote
     period: Jul 2026 – Present
     points:
