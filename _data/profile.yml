@@ -13,7 +13,7 @@ photo: /assets/img/profile.jpg
 headline: agents that ship
 intro: >
   Multi-agent systems and production RAG for telecom, banking, healthcare
-  and manufacturing, deployed in the client's own AWS account. I take each
+  and manufacturing, deployed in the client's own cloud on AWS or Azure. I take each
   one from requirements and architecture to a system running with
   guardrails, evaluation and monitoring.
 
@@ -29,8 +29,8 @@ links:
 stats:
   - value: "4.5 yrs"
     label: Software and AI engineering
-  - value: "2+ yrs"
-    label: Focused on Generative AI
+  - value: "AWS · Azure"
+    label: Clouds I deploy on
   - value: "5"
     label: Telecom · Banking · Healthcare · Mfg · Enterprise
   - value: "5 certs"
@@ -43,6 +43,8 @@ stats:
     label: Prescription accuracy, English and Hindi
   - value: "75%"
     label: Less manual code re-engineering
+  - value: "2+ yrs"
+    label: Focused on Generative AI
 
 about:
   title: Agents are only useful when they are right
@@ -57,7 +59,7 @@ about:
       client requirements to architecture.
     - >
       Before that, at Xebia and Celebal Technologies, I shipped GenAI on AWS
-      for enterprise knowledge, healthcare, manufacturing and code
+      and Azure for enterprise knowledge, healthcare, manufacturing and code
       modernization. I'm certified in Generative AI by NVIDIA (Professional
       and Associate) and Databricks, and in Azure by Microsoft.
     - >
@@ -69,7 +71,7 @@ strengths:
     text: Planner/router orchestration with specialised agents, tool calling and fan-out/fan-in.
   - title: Answers grounded in your data
     text: RAG over documents and databases, validated JSON outputs and DeepEval checks.
-  - title: Production-ready on AWS
+  - title: Production-ready on AWS and Azure
     text: Retries, idempotency, dead-letter queues, caching and CloudWatch alarms.
   - title: Guardrails and compliance
     text: PII filtering, moderation, access control and audit trails, including regulated clinical work.
@@ -104,8 +106,8 @@ capabilities:
     text: Structured outputs, DeepEval evaluation and self-correcting generation loops.
     tags: [DeepEval, JSON schemas, prompt engineering]
   - title: Cloud and serverless
-    text: Agents served on AWS with retries, idempotency, dead-letter queues and observability.
-    tags: [Lambda, API Gateway, DynamoDB, SQS, CloudWatch]
+    text: Agents served on AWS and Azure with retries, idempotency, dead-letter queues and observability.
+    tags: [AWS Lambda, Step Functions, Bedrock, Azure OpenAI, Azure Functions, Azure AI Search]
   - title: Security and guardrails
     text: PII filtering, moderation, fine-grained access control and audit logging.
     tags: [Bedrock Guardrails, IAM, audit trails]
@@ -121,7 +123,7 @@ skills:
   - group: Backend and APIs
     items: [Python, FastAPI, Flask, REST APIs, LangChain, SQL, Pandas, NumPy]
   - group: Cloud and ops
-    items: [AWS, Microsoft Azure, Docker, Kubernetes, Redis, CloudWatch]
+    items: [AWS, Microsoft Azure, Azure OpenAI, Azure AI Search, Docker, Kubernetes, Redis, CloudWatch]
 
 projects:
   - category: Telecom · AWS
